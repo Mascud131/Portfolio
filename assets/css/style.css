@@ -447,8 +447,8 @@ body{
 .work__card--link:hover .work__logo img{ transform: scale(1.06); }
 .work__logo--taskly{ background: radial-gradient(circle at 50% 40%, #2f55ad 0%, #1a2a66 100%); }
 .work__logo--taskly img{ border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
-.work__logo--lumi{ background: radial-gradient(circle at 50% 40%, #3a3d44 0%, #14161b 100%); }
-.work__logo--lumi img{ border-radius: 50%; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+.work__logo--lumi{ background: radial-gradient(circle at 50% 40%, #fff3f6 0%, #fbdbe4 55%, #f4c3d1 100%); }
+.work__logo--lumi img{ border-radius: 50%; border: 4px solid #fff; box-shadow: 0 10px 30px rgba(177,74,105,.28); }
 .work__link{ font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--teal); display: inline-flex; gap: 6px; align-items: center; }
 .work__link .arrow{ transition: transform .2s ease; }
 .work__card--link:hover .work__link .arrow{ transform: translate(3px, -3px); }
